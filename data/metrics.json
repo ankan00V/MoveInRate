@@ -1,66 +1,66 @@
 {
-  "generated_at": "2026-11-23T09:20+00:00",
-  "data_through": "2026-11-21",
+  "generated_at": "2026-11-30T10:05+00:00",
+  "data_through": "2026-11-28",
   "store": {
     "title": "MoveInSync",
-    "score": 4.6436677,
-    "ratings": 116391,
-    "reviews": 23855,
+    "score": 4.642819,
+    "ratings": 116592,
+    "reviews": 23882,
     "installs": "1,000,000+",
-    "version": "12.22.0",
+    "version": "12.23.0",
     "histogram": [
-      7416,
-      852,
-      1164,
-      6917,
-      100038
+      7425,
+      862,
+      1174,
+      6999,
+      100127
     ],
     "written_histogram": [
-      6409,
-      1175,
-      1092,
+      6412,
+      1176,
+      1093,
       2808,
-      13088
+      13114
     ],
     "star_only_histogram": [
-      1007,
+      1013,
       0,
-      72,
-      4109,
-      86950
+      81,
+      4191,
+      87013
     ]
   },
   "corpus": {
-    "reviews_total": 24572,
+    "reviews_total": 24603,
     "first": "2014-03-14"
   },
   "last_12m": {
-    "reviews": 2774,
-    "avg": 3.8460706560922855,
-    "one_star": 0.23972602739726026,
-    "negative": 749,
-    "negative_share": 0.27000720980533527,
-    "reply_rate": 0.018385003604902667,
+    "reviews": 2771,
+    "avg": 3.8560086611331648,
+    "one_star": 0.237098520389751,
+    "negative": 741,
+    "negative_share": 0.2674124864669794,
+    "reply_rate": 0.014435221941537351,
     "negative_by_owner": {
-      "app": 0.472630173564753,
-      "generic": 0.2897196261682243,
-      "ops": 0.12016021361815754,
-      "both": 0.11748998664886515
+      "app": 0.4682860998650472,
+      "generic": 0.291497975708502,
+      "ops": 0.1214574898785425,
+      "both": 0.11875843454790823
     }
   },
   "most_relevant": {
-    "avg": 1.925,
+    "avg": 2.1,
     "n": 40,
     "reply_rate": 0.05,
-    "one_or_two_star": 0.775
+    "one_or_two_star": 0.725
   },
   "monthly": [
     {
       "month": "2023-11",
-      "n": 73,
-      "avg": 3.73972602739726,
-      "one_star": 0.2328767123287671,
-      "reply_rate": 0.9726027397260274
+      "n": 22,
+      "avg": 3.9545454545454546,
+      "one_star": 0.18181818181818182,
+      "reply_rate": 1.0
     },
     {
       "month": "2023-12",
@@ -267,10 +267,10 @@
     },
     {
       "month": "2026-05",
-      "n": 246,
-      "avg": 4.020325203252033,
-      "one_star": 0.2032520325203252,
-      "reply_rate": 0.0040650406504065045
+      "n": 245,
+      "avg": 4.016326530612245,
+      "one_star": 0.20408163265306123,
+      "reply_rate": 0.004081632653061225
     },
     {
       "month": "2026-06",
@@ -295,10 +295,10 @@
     },
     {
       "month": "2026-09",
-      "n": 244,
-      "avg": 3.8524590163934427,
-      "one_star": 0.2459016393442623,
-      "reply_rate": 0.004098360655737705
+      "n": 243,
+      "avg": 3.847736625514403,
+      "one_star": 0.24691358024691357,
+      "reply_rate": 0.00411522633744856
     },
     {
       "month": "2026-10",
@@ -309,9 +309,9 @@
     },
     {
       "month": "2026-11",
-      "n": 124,
-      "avg": 3.7903225806451615,
-      "one_star": 0.24193548387096775,
+      "n": 157,
+      "avg": 3.9363057324840764,
+      "one_star": 0.21019108280254778,
       "reply_rate": 0.0
     }
   ],
@@ -320,11 +320,11 @@
       "key": "unspecified",
       "label": "Generic (e.g. 'worst app', no detail)",
       "owner": "-",
-      "reviews": 217,
-      "share_of_negative": 0.2897196261682243,
+      "reviews": 216,
+      "share_of_negative": 0.291497975708502,
       "upvotes": 6,
-      "share_last_30d": 0.27450980392156865,
-      "share_trailing_180d": 0.25853658536585367,
+      "share_last_30d": 0.325,
+      "share_trailing_180d": 0.2584541062801932,
       "spiking": false,
       "quotes": [
         {
@@ -340,10 +340,10 @@
           "version": "12.12.3"
         },
         {
-          "text": "worst app. no feedback link. message comes wrongly before the vehicle arrives or reaches destination",
-          "stars": 1,
-          "date": "2026-09-04",
-          "version": "12.17.0"
+          "text": "different drivers every time makes a troublesome if your Google coordinates are even a little dicey",
+          "stars": 2,
+          "date": "2026-11-27",
+          "version": "12.23.0"
         }
       ]
     },
@@ -351,11 +351,11 @@
       "key": "crash_not_opening",
       "label": "Crashes, won't open, slow / blank screen",
       "owner": "app",
-      "reviews": 169,
-      "share_of_negative": 0.22563417890520696,
+      "reviews": 164,
+      "share_of_negative": 0.2213225371120108,
       "upvotes": 63,
-      "share_last_30d": 0.1568627450980392,
-      "share_trailing_180d": 0.25853658536585367,
+      "share_last_30d": 0.125,
+      "share_trailing_180d": 0.2536231884057971,
       "spiking": false,
       "quotes": [
         {
@@ -382,11 +382,11 @@
       "key": "booking_flow",
       "label": "Booking, cancel, waitlist & schedule flow",
       "owner": "app",
-      "reviews": 99,
-      "share_of_negative": 0.1321762349799733,
+      "reviews": 98,
+      "share_of_negative": 0.13225371120107962,
       "upvotes": 34,
-      "share_last_30d": 0.09803921568627451,
-      "share_trailing_180d": 0.14390243902439023,
+      "share_last_30d": 0.05,
+      "share_trailing_180d": 0.1473429951690821,
       "spiking": false,
       "quotes": [
         {
@@ -413,11 +413,11 @@
       "key": "login_otp_session",
       "label": "Login, OTP & forced logouts",
       "owner": "app",
-      "reviews": 94,
-      "share_of_negative": 0.12550066755674233,
+      "reviews": 92,
+      "share_of_negative": 0.1241565452091768,
       "upvotes": 29,
-      "share_last_30d": 0.11764705882352941,
-      "share_trailing_180d": 0.10975609756097561,
+      "share_last_30d": 0.075,
+      "share_trailing_180d": 0.11352657004830918,
       "spiking": false,
       "quotes": [
         {
@@ -444,11 +444,11 @@
       "key": "tracking_eta",
       "label": "Live tracking, GPS, ETA & location accuracy",
       "owner": "app",
-      "reviews": 91,
-      "share_of_negative": 0.12149532710280374,
-      "upvotes": 35,
-      "share_last_30d": 0.17647058823529413,
-      "share_trailing_180d": 0.12682926829268293,
+      "reviews": 89,
+      "share_of_negative": 0.12010796221322537,
+      "upvotes": 34,
+      "share_last_30d": 0.175,
+      "share_trailing_180d": 0.1280193236714976,
       "spiking": false,
       "quotes": [
         {
@@ -476,11 +476,11 @@
       "label": "Transport service / vendor / desk (general)",
       "owner": "ops",
       "reviews": 81,
-      "share_of_negative": 0.1081441922563418,
+      "share_of_negative": 0.10931174089068826,
       "upvotes": 22,
-      "share_last_30d": 0.19607843137254902,
-      "share_trailing_180d": 0.1024390243902439,
-      "spiking": true,
+      "share_last_30d": 0.15,
+      "share_trailing_180d": 0.10628019323671498,
+      "spiking": false,
       "quotes": [
         {
           "text": "so much ridiculous app. After 3 no show cab facility nahi milti... shiiii Ganda app",
@@ -506,11 +506,11 @@
       "key": "contact_support",
       "label": "Can't reach driver / helpdesk from the app",
       "owner": "app",
-      "reviews": 72,
-      "share_of_negative": 0.09612817089452604,
-      "upvotes": 35,
-      "share_last_30d": 0.19607843137254902,
-      "share_trailing_180d": 0.08048780487804878,
+      "reviews": 71,
+      "share_of_negative": 0.09581646423751687,
+      "upvotes": 34,
+      "share_last_30d": 0.2,
+      "share_trailing_180d": 0.0821256038647343,
       "spiking": true,
       "quotes": [
         {
@@ -538,10 +538,10 @@
       "label": "Late cabs, no-shows, cab not assigned",
       "owner": "ops",
       "reviews": 68,
-      "share_of_negative": 0.09078771695594126,
+      "share_of_negative": 0.09176788124156546,
       "upvotes": 37,
-      "share_last_30d": 0.058823529411764705,
-      "share_trailing_180d": 0.11219512195121951,
+      "share_last_30d": 0.05,
+      "share_trailing_180d": 0.1111111111111111,
       "spiking": false,
       "quotes": [
         {
@@ -569,10 +569,10 @@
       "label": "Routing, clubbing, nodal points & trip length",
       "owner": "ops",
       "reviews": 47,
-      "share_of_negative": 0.06275033377837116,
+      "share_of_negative": 0.06342780026990553,
       "upvotes": 16,
-      "share_last_30d": 0.0392156862745098,
-      "share_trailing_180d": 0.06585365853658537,
+      "share_last_30d": 0.025,
+      "share_trailing_180d": 0.06763285024154589,
       "spiking": false,
       "quotes": [
         {
@@ -600,10 +600,10 @@
       "label": "New UI / update made it harder to use",
       "owner": "app",
       "reviews": 39,
-      "share_of_negative": 0.0520694259012016,
+      "share_of_negative": 0.05263157894736842,
       "upvotes": 9,
-      "share_last_30d": 0.0196078431372549,
-      "share_trailing_180d": 0.05853658536585366,
+      "share_last_30d": 0.025,
+      "share_trailing_180d": 0.057971014492753624,
       "spiking": false,
       "quotes": [
         {
@@ -631,10 +631,10 @@
       "label": "Forced trip rating, review nags, policy re-accept, permissions, banners",
       "owner": "app",
       "reviews": 29,
-      "share_of_negative": 0.03871829105473965,
-      "upvotes": 14,
-      "share_last_30d": 0.0392156862745098,
-      "share_trailing_180d": 0.03414634146341464,
+      "share_of_negative": 0.03913630229419703,
+      "upvotes": 16,
+      "share_last_30d": 0.05,
+      "share_trailing_180d": 0.036231884057971016,
       "spiking": false,
       "quotes": [
         {
@@ -662,11 +662,11 @@
       "label": "Notification spam / wrong notifications",
       "owner": "app",
       "reviews": 23,
-      "share_of_negative": 0.030707610146862484,
+      "share_of_negative": 0.0310391363022942,
       "upvotes": 14,
-      "share_last_30d": 0.058823529411764705,
-      "share_trailing_180d": 0.03170731707317073,
-      "spiking": true,
+      "share_last_30d": 0.025,
+      "share_trailing_180d": 0.033816425120772944,
+      "spiking": false,
       "quotes": [
         {
           "text": "bookings done via app are lost. u realize this very late as there is no notification",
@@ -693,10 +693,10 @@
       "label": "'Not installed from Play Store' / forced reinstall",
       "owner": "app",
       "reviews": 21,
-      "share_of_negative": 0.028037383177570093,
-      "upvotes": 9,
-      "share_last_30d": 0.058823529411764705,
-      "share_trailing_180d": 0.03414634146341464,
+      "share_of_negative": 0.02834008097165992,
+      "upvotes": 11,
+      "share_last_30d": 0.075,
+      "share_trailing_180d": 0.033816425120772944,
       "spiking": true,
       "quotes": [
         {
@@ -724,10 +724,10 @@
       "label": "Driver behaviour & professionalism",
       "owner": "ops",
       "reviews": 14,
-      "share_of_negative": 0.018691588785046728,
+      "share_of_negative": 0.018893387314439947,
       "upvotes": 11,
-      "share_last_30d": 0.0392156862745098,
-      "share_trailing_180d": 0.01951219512195122,
+      "share_last_30d": 0.05,
+      "share_trailing_180d": 0.01932367149758454,
       "spiking": true,
       "quotes": [
         {
@@ -751,45 +751,14 @@
       ]
     },
     {
-      "key": "boarding_qr",
-      "label": "Boarding: QR scan & OTP screen",
-      "owner": "app",
-      "reviews": 10,
-      "share_of_negative": 0.01335113484646195,
-      "upvotes": 2,
-      "share_last_30d": 0.0,
-      "share_trailing_180d": 0.014634146341463415,
-      "spiking": false,
-      "quotes": [
-        {
-          "text": "Qr code scanner not working very difficult to scan .only in some angles it's scanning .issue happening from past few weeks before it was fine no issue with my other qr code scanner only movensync has issue",
-          "stars": 2,
-          "date": "2026-03-24",
-          "version": "12.11.0"
-        },
-        {
-          "text": "The new feature and very annoying feature which you have introduced - when you click view otp , it pops up the seat belt safely first. Why do you ask for user input one more click . very annoying I should be able to see the otp in one click.",
-          "stars": 2,
-          "date": "2026-10-09",
-          "version": "12.19.0"
-        },
-        {
-          "text": "not as good as efmfm, scanning qr to board cab was really cool",
-          "stars": 1,
-          "date": "2026-06-28",
-          "version": "12.14.0"
-        }
-      ]
-    },
-    {
       "key": "safety",
       "label": "Safety concerns",
       "owner": "ops",
       "reviews": 10,
-      "share_of_negative": 0.01335113484646195,
+      "share_of_negative": 0.01349527665317139,
       "upvotes": 2,
-      "share_last_30d": 0.0196078431372549,
-      "share_trailing_180d": 0.01951219512195122,
+      "share_last_30d": 0.025,
+      "share_trailing_180d": 0.01932367149758454,
       "spiking": false,
       "quotes": [
         {
@@ -813,14 +782,45 @@
       ]
     },
     {
+      "key": "boarding_qr",
+      "label": "Boarding: QR scan & OTP screen",
+      "owner": "app",
+      "reviews": 8,
+      "share_of_negative": 0.010796221322537112,
+      "upvotes": 2,
+      "share_last_30d": 0.0,
+      "share_trailing_180d": 0.014492753623188406,
+      "spiking": false,
+      "quotes": [
+        {
+          "text": "Qr code scanner not working very difficult to scan .only in some angles it's scanning .issue happening from past few weeks before it was fine no issue with my other qr code scanner only movensync has issue",
+          "stars": 2,
+          "date": "2026-03-24",
+          "version": "12.11.0"
+        },
+        {
+          "text": "The new feature and very annoying feature which you have introduced - when you click view otp , it pops up the seat belt safely first. Why do you ask for user input one more click . very annoying I should be able to see the otp in one click.",
+          "stars": 2,
+          "date": "2026-10-09",
+          "version": "12.19.0"
+        },
+        {
+          "text": "not as good as efmfm, scanning qr to board cab was really cool",
+          "stars": 1,
+          "date": "2026-06-28",
+          "version": "12.14.0"
+        }
+      ]
+    },
+    {
       "key": "offline_info",
       "label": "Trip details / OTP / cab no. unavailable when needed",
       "owner": "app",
       "reviews": 5,
-      "share_of_negative": 0.006675567423230975,
-      "upvotes": 5,
-      "share_last_30d": 0.0196078431372549,
-      "share_trailing_180d": 0.007317073170731708,
+      "share_of_negative": 0.006747638326585695,
+      "upvotes": 6,
+      "share_last_30d": 0.025,
+      "share_trailing_180d": 0.007246376811594203,
       "spiking": true,
       "quotes": [
         {
@@ -834,48 +834,33 @@
   ],
   "releases": [
     {
+      "version": "12.7",
+      "first_seen": "2025-11-28",
+      "reviews": 16,
+      "avg": 3.875,
+      "one_star": 0.25,
+      "baseline_one_star": 0.264750378214826,
+      "regression": false,
+      "watch": false,
+      "top_negative_themes": [
+        "Live tracking, GPS, ETA & location accuracy",
+        "Transport service / vendor / desk (general)",
+        "Boarding: QR scan & OTP screen"
+      ]
+    },
+    {
       "version": "12.6",
-      "first_seen": "2025-11-22",
-      "reviews": 21,
-      "avg": 3.857142857142857,
-      "one_star": 0.2857142857142857,
-      "baseline_one_star": 0.25892857142857145,
+      "first_seen": "2025-11-30",
+      "reviews": 11,
+      "avg": 3.1818181818181817,
+      "one_star": 0.45454545454545453,
+      "baseline_one_star": 0.26666666666666666,
       "regression": false,
       "watch": false,
       "top_negative_themes": [
         "New UI / update made it harder to use",
         "Login, OTP & forced logouts",
         "Crashes, won't open, slow / blank screen"
-      ]
-    },
-    {
-      "version": "12.7",
-      "first_seen": "2025-11-22",
-      "reviews": 36,
-      "avg": 3.611111111111111,
-      "one_star": 0.3055555555555556,
-      "baseline_one_star": 0.2578241430700447,
-      "regression": false,
-      "watch": false,
-      "top_negative_themes": [
-        "Live tracking, GPS, ETA & location accuracy",
-        "Crashes, won't open, slow / blank screen",
-        "Boarding: QR scan & OTP screen"
-      ]
-    },
-    {
-      "version": "12.4",
-      "first_seen": "2025-11-27",
-      "reviews": 7,
-      "avg": 3.2857142857142856,
-      "one_star": 0.42857142857142855,
-      "baseline_one_star": 0.26251896813353565,
-      "regression": false,
-      "watch": false,
-      "top_negative_themes": [
-        "Notification spam / wrong notifications",
-        "Late cabs, no-shows, cab not assigned",
-        "Transport service / vendor / desk (general)"
       ]
     },
     {
@@ -943,6 +928,21 @@
       "regression": false,
       "watch": false,
       "top_negative_themes": []
+    },
+    {
+      "version": "12.4",
+      "first_seen": "2025-12-15",
+      "reviews": 6,
+      "avg": 3.6666666666666665,
+      "one_star": 0.3333333333333333,
+      "baseline_one_star": 0.2688330871491876,
+      "regression": false,
+      "watch": false,
+      "top_negative_themes": [
+        "Notification spam / wrong notifications",
+        "Late cabs, no-shows, cab not assigned",
+        "Transport service / vendor / desk (general)"
+      ]
     },
     {
       "version": "12.8",
@@ -1241,9 +1241,9 @@
     {
       "version": "12.11.1",
       "first_seen": "2026-03-31",
-      "reviews": 99,
-      "avg": 4.171717171717172,
-      "one_star": 0.1717171717171717,
+      "reviews": 98,
+      "avg": 4.163265306122449,
+      "one_star": 0.17346938775510204,
       "baseline_one_star": 0.23770491803278687,
       "regression": false,
       "watch": false,
@@ -1330,7 +1330,7 @@
       "reviews": 37,
       "avg": 3.72972972972973,
       "one_star": 0.2702702702702703,
-      "baseline_one_star": 0.2079343365253078,
+      "baseline_one_star": 0.20821917808219179,
       "regression": false,
       "watch": true,
       "top_negative_themes": [
@@ -1345,7 +1345,7 @@
       "reviews": 94,
       "avg": 3.6702127659574466,
       "one_star": 0.30851063829787234,
-      "baseline_one_star": 0.21767810026385223,
+      "baseline_one_star": 0.21796565389696168,
       "regression": true,
       "watch": false,
       "top_negative_themes": [
@@ -1360,7 +1360,7 @@
       "reviews": 29,
       "avg": 3.896551724137931,
       "one_star": 0.2413793103448276,
-      "baseline_one_star": 0.2222222222222222,
+      "baseline_one_star": 0.2225201072386059,
       "regression": false,
       "watch": false,
       "top_negative_themes": [
@@ -1375,7 +1375,7 @@
       "reviews": 38,
       "avg": 3.3684210526315788,
       "one_star": 0.3684210526315789,
-      "baseline_one_star": 0.22363405336721728,
+      "baseline_one_star": 0.22391857506361323,
       "regression": true,
       "watch": false,
       "top_negative_themes": [
@@ -1390,7 +1390,7 @@
       "reviews": 142,
       "avg": 3.816901408450704,
       "one_star": 0.24647887323943662,
-      "baseline_one_star": 0.23333333333333334,
+      "baseline_one_star": 0.23362175525339926,
       "regression": false,
       "watch": false,
       "top_negative_themes": [
@@ -1405,7 +1405,7 @@
       "reviews": 83,
       "avg": 4.036144578313253,
       "one_star": 0.1927710843373494,
-      "baseline_one_star": 0.25092707045735474,
+      "baseline_one_star": 0.25123762376237624,
       "regression": false,
       "watch": false,
       "top_negative_themes": [
@@ -1420,7 +1420,7 @@
       "reviews": 1,
       "avg": 5.0,
       "one_star": 0.0,
-      "baseline_one_star": 0.24362244897959184,
+      "baseline_one_star": 0.24393358876117496,
       "regression": false,
       "watch": false,
       "top_negative_themes": []
@@ -1431,7 +1431,7 @@
       "reviews": 88,
       "avg": 3.852272727272727,
       "one_star": 0.20454545454545456,
-      "baseline_one_star": 0.24076433121019108,
+      "baseline_one_star": 0.24107142857142858,
       "regression": false,
       "watch": false,
       "top_negative_themes": [
@@ -1446,7 +1446,7 @@
       "reviews": 38,
       "avg": 3.526315789473684,
       "one_star": 0.34210526315789475,
-      "baseline_one_star": 0.2407170294494238,
+      "baseline_one_star": 0.24102564102564103,
       "regression": true,
       "watch": false,
       "top_negative_themes": [
@@ -1461,7 +1461,7 @@
       "reviews": 143,
       "avg": 3.7202797202797204,
       "one_star": 0.27972027972027974,
-      "baseline_one_star": 0.24528301886792453,
+      "baseline_one_star": 0.2455919395465995,
       "regression": false,
       "watch": false,
       "top_negative_themes": [
@@ -1476,7 +1476,7 @@
       "reviews": 1,
       "avg": 5.0,
       "one_star": 0.0,
-      "baseline_one_star": 0.2518987341772152,
+      "baseline_one_star": 0.2522179974651457,
       "regression": false,
       "watch": false,
       "top_negative_themes": []
@@ -1487,7 +1487,7 @@
       "reviews": 65,
       "avg": 4.107692307692307,
       "one_star": 0.2,
-      "baseline_one_star": 0.2569620253164557,
+      "baseline_one_star": 0.2572877059569075,
       "regression": false,
       "watch": false,
       "top_negative_themes": [
@@ -1556,7 +1556,7 @@
       "reviews": 1,
       "avg": 5.0,
       "one_star": 0.0,
-      "baseline_one_star": 0.2483745123537061,
+      "baseline_one_star": 0.24869791666666666,
       "regression": false,
       "watch": false,
       "top_negative_themes": []
@@ -1564,10 +1564,10 @@
     {
       "version": "12.20.0",
       "first_seen": "2026-10-06",
-      "reviews": 107,
-      "avg": 3.897196261682243,
-      "one_star": 0.22429906542056074,
-      "baseline_one_star": 0.23983169705469845,
+      "reviews": 109,
+      "avg": 3.8807339449541285,
+      "one_star": 0.22935779816513763,
+      "baseline_one_star": 0.2401685393258427,
       "regression": false,
       "watch": false,
       "top_negative_themes": [
@@ -1582,7 +1582,7 @@
       "reviews": 65,
       "avg": 3.8461538461538463,
       "one_star": 0.2,
-      "baseline_one_star": 0.25742574257425743,
+      "baseline_one_star": 0.2577903682719547,
       "regression": false,
       "watch": false,
       "top_negative_themes": [
@@ -1594,10 +1594,10 @@
     {
       "version": "12.22.0",
       "first_seen": "2026-11-08",
-      "reviews": 36,
-      "avg": 4.25,
-      "one_star": 0.1388888888888889,
-      "baseline_one_star": 0.25072463768115943,
+      "reviews": 53,
+      "avg": 4.415094339622642,
+      "one_star": 0.11320754716981132,
+      "baseline_one_star": 0.251088534107402,
       "regression": false,
       "watch": false,
       "top_negative_themes": [
@@ -1612,20 +1612,29 @@
       "reviews": 1,
       "avg": 1.0,
       "one_star": 1.0,
-      "baseline_one_star": 0.24382716049382716,
+      "baseline_one_star": 0.24420401854714066,
       "regression": false,
       "watch": false,
       "top_negative_themes": [
         "Can't reach driver / helpdesk from the app"
       ]
+    },
+    {
+      "version": "12.23.0",
+      "first_seen": "2026-11-24",
+      "reviews": 10,
+      "avg": 4.1,
+      "one_star": 0.1,
+      "baseline_one_star": 0.2444794952681388,
+      "regression": false,
+      "watch": false,
+      "top_negative_themes": []
     }
   ],
   "alerts": {
     "release_regressions": [],
     "spiking_themes": [
-      "Transport service / vendor / desk (general)",
       "Can't reach driver / helpdesk from the app",
-      "Notification spam / wrong notifications",
       "'Not installed from Play Store' / forced reinstall",
       "Driver behaviour & professionalism",
       "Trip details / OTP / cab no. unavailable when needed"
@@ -1640,33 +1649,33 @@
   },
   "benchmark": {
     "title": "Safetrax Commuter",
-    "score": 4.7186594,
-    "ratings": 24294,
+    "score": 4.7177052,
+    "ratings": 24317,
     "last_12m_reviews": 109,
-    "last_12m_avg": 2.9174311926605503,
-    "last_12m_one_star": 0.44954128440366975,
-    "last_12m_reply_rate": 1.0
+    "last_12m_avg": 2.8807339449541285,
+    "last_12m_one_star": 0.45871559633027525,
+    "last_12m_reply_rate": 0.981651376146789
   },
   "other_apps": [
     {
       "app_id": "com.moveinsync.driver.lite",
       "title": "Moveinsync Partner - Lite",
       "score": 4.24,
-      "ratings": 722,
+      "ratings": 723,
       "installs": "100,000+"
     },
     {
       "app_id": "com.moveinsync.driver.dco",
       "title": "MoveInSync - Driver Partner",
-      "score": 3.6515152,
-      "ratings": 66,
+      "score": 3.6567163,
+      "ratings": 67,
       "installs": "10,000+"
     },
     {
       "app_id": "field.moveinsync.ets",
       "title": "MoveInSync - Field app",
-      "score": 3.9629629,
-      "ratings": 27,
+      "score": 4,
+      "ratings": 28,
       "installs": "5,000+"
     }
   ]
